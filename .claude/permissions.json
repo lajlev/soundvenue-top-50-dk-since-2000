@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "bash": [
+      "git init:*",
+      "git add:*",
+      "git commit:*",
+      "gh repo create:*"
+    ]
+  }
+}
